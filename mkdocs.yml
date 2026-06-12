@@ -1,0 +1,8 @@
+site_name: gola
+site_description: Go port of the HOLA layout engine
+site_url: https://github.com/andrewh/gola
+docs_dir: docs
+theme:
+  name: material
+nav:
+  - Home: index.md
